@@ -13,9 +13,9 @@
 - How to hire: call or text (631) 835-4663
 
 ## Pages
-- [Home](https://georgelandscaping.pages.dev/): overview, service area, FAQ
-- [Lawn Maintenance](https://georgelandscaping.pages.dev/lawn-maintenance/): lawn mowing and maintenance in Port Jefferson Station, NY
-- [Spring & Fall Clean Up](https://georgelandscaping.pages.dev/spring-fall-cleanup/): seasonal yard cleanups and leaf removal
+- [Home](https://george-landscaping-site.terrylmontgomery.workers.dev/): overview, service area, FAQ
+- [Lawn Maintenance](https://george-landscaping-site.terrylmontgomery.workers.dev/lawn-maintenance/): lawn mowing and maintenance in Port Jefferson Station, NY
+- [Spring & Fall Clean Up](https://george-landscaping-site.terrylmontgomery.workers.dev/spring-fall-cleanup/): seasonal yard cleanups and leaf removal
 
 ## FAQ
 - Q: What services does George Landscaping offer?

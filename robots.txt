@@ -50,4 +50,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://georgelandscaping.pages.dev/sitemap.xml
+Sitemap: https://george-landscaping-site.terrylmontgomery.workers.dev/sitemap.xml
