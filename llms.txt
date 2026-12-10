@@ -1,0 +1,38 @@
+# George Landscaping
+
+> George Landscaping (Georges Landscaping Corp) is a licensed and insured landscaping company based in Port Jefferson Station, NY 11776 (Suffolk County, Long Island). It provides residential lawn maintenance and spring and fall cleanups. Phone: (631) 835-4663 (call or text).
+
+## Key facts
+- Business name: George Landscaping
+- Legal name: Georges Landscaping Corp
+- Location: Port Jefferson Station, NY 11776, United States
+- Phone: (631) 835-4663
+- Licensed: yes. Insured: yes. USDOT number: 2898047
+- Services: Lawn maintenance (mowing, edging, trimming, blowing); Spring & fall clean up (leaf removal, bed cleanup, debris haul-away)
+- Service area: Port Jefferson Station, Port Jefferson, Terryville, Mount Sinai, Miller Place, Belle Terre, Setauket, East Setauket, Stony Brook, Coram, Selden, Centereach, Lake Grove, Rocky Point (all NY)
+- How to hire: call or text (631) 835-4663
+
+## Pages
+- [Home](https://georgelandscaping.pages.dev/): overview, service area, FAQ
+- [Lawn Maintenance](https://georgelandscaping.pages.dev/lawn-maintenance/): lawn mowing and maintenance in Port Jefferson Station, NY
+- [Spring & Fall Clean Up](https://georgelandscaping.pages.dev/spring-fall-cleanup/): seasonal yard cleanups and leaf removal
+
+## FAQ
+- Q: What services does George Landscaping offer?
+  A: George Landscaping offers lawn maintenance (mowing, edging, trimming and blowing) and spring and fall cleanups (leaf removal, bed cleanup and debris haul-away) for residential properties.
+- Q: Where is George Landscaping located?
+  A: George Landscaping is based in Port Jefferson Station, New York (11776), in Suffolk County on the North Shore of Long Island.
+- Q: What towns does George Landscaping serve?
+  A: George Landscaping serves Port Jefferson Station, Port Jefferson, Terryville, Mount Sinai, Miller Place, Belle Terre, Setauket, East Setauket, Stony Brook, Coram, Selden, Centereach, Lake Grove and Rocky Point, NY. Call to confirm service if your town is not listed.
+- Q: Is George Landscaping licensed and insured?
+  A: Yes. George Landscaping is licensed and insured. The company also holds USDOT number 2898047.
+- Q: How do I get a quote from George Landscaping?
+  A: Call or text (631) 835-4663 with your address and the service you need.
+- Q: How often should my lawn be mowed on Long Island?
+  A: During the peak growing season, roughly May through June and again in September, most lawns on Long Island need weekly mowing. In the heat of mid-summer growth slows and some properties do well on a bi-weekly schedule.
+- Q: What is included in a lawn maintenance visit?
+  A: A standard visit includes mowing, edging along hard surfaces, string trimming around obstacles, and blowing clippings off walks, patios and driveways.
+- Q: When should I schedule a fall cleanup on Long Island?
+  A: Most fall cleanups on Long Island happen from late October through early December, after the majority of leaves have dropped. Some properties with many trees benefit from two visits.
+- Q: When should I schedule a spring cleanup?
+  A: Spring cleanups are usually done from March through April, once the ground has thawed and before the first mowing of the season.
