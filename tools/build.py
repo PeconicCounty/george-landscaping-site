@@ -15,7 +15,7 @@ ZIP = "11776"
 GEO = (40.9254, -73.0473)
 AREA = ["Port Jefferson Station", "Port Jefferson", "Terryville", "Mount Sinai", "Miller Place",
         "Belle Terre", "Setauket", "East Setauket", "Stony Brook", "Coram", "Selden", "Centereach",
-        "Lake Grove", "Rocky Point"]
+        "Lake Grove", "Rocky Point", "Shoreham", "Wading River"]
 
 SERVICES = [
     {
